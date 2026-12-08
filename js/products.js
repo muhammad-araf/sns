@@ -210,7 +210,7 @@ window.SNS = (function () {
         var n = list.length;
         return '<article class="cat-card card-lift"><div class="ph"><img src="' + c.img + '" alt="' + window.t(c.tkey) + '" loading="lazy"></div>' +
           '<div class="bd"><span class="ghost-num">0' + (i + 1) + '</span>' +
-          '<h3 class="card-title">' + window.t(c.tkey) + '</h3><p class="desc" style="margin-top:.5rem;flex:1;line-height:1.7;color:var(--muted)">' + window.t(c.desc) + '</p>' +
+          '<h3 class="card-title">' + window.t(c.tkey) + '</h3><p class="desc" style="margin-top:.35rem;flex:1;line-height:1.55;color:var(--muted)">' + window.t(c.desc) + '</p>' +
           '<div class="chips">' + list.map(function (p) { return '<span class="chip">' + p.variety + '</span>'; }).join('') + '</div>' +
           '<a class="learn-link" href="/products/?cat=' + encodeURIComponent(c.key) + '">' + window.t('cat_view') + ' <span class="arr">→</span></a>' +
           '<span style="font-size:.8rem;color:var(--muted)">' + n + ' ' + window.t(n === 1 ? 'cat_variety' : 'cat_varieties') + '</span></div></article>';
