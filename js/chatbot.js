@@ -41,8 +41,8 @@
       return listProducts(named, ur ? 'جی ہاں، یہ قسم دستیاب ہے:' : 'Yes, this variety is available:');
     }
     if (has('price', 'cost', 'rate', 'قیمت', 'ریٹ', 'کتنے', 'دام')) {
-      return ur ? 'قیمتیں کال یا واٹس ایپ پر بتائی جاتی ہیں تاکہ تازہ ترین ریٹ ملے۔ واٹس ایپ کریں: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">0300 0616689</a> یا کال کریں: 055-4256189۔'
-        : 'Prices are confirmed on call or WhatsApp so you always get the latest rate. WhatsApp us: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">0300 0616689</a> or call 055-4256189.';
+      return ur ? 'قیمتیں کال یا واٹس ایپ پر بتائی جاتی ہیں تاکہ تازہ ترین ریٹ ملے۔ واٹس ایپ کریں: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a> یا کال کریں: +92 55 4256189۔'
+        : 'Prices are confirmed on call or WhatsApp so you always get the latest rate. WhatsApp us: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a> or call +92 55 4256189.';
     }
     if (has('pack', 'size', 'gram', 'پیک', 'سائز', 'گرام')) {
       return ur ? 'پیک سائز جو ہماری فہرست میں درج ہیں: بلیک ہاٹ ایف ون — 10 گرام؛ شہریار ایف ون، S9711 ایف ون، اجوبہ ایف ون — 50 گرام۔ باقی اقسام کا پیک سائز کال پر تصدیق ہوگا۔'
@@ -53,20 +53,20 @@
         : 'Ordering is simple: (1) on the Products page, tap "Add to Enquiry" on the seeds you want, (2) open your Enquiry list, (3) tap "Send on WhatsApp". We will confirm price and availability.';
     }
     if (has('contact', 'phone', 'call', 'number', 'address', 'رابطہ', 'فون', 'نمبر', 'پتہ', 'ای میل')) {
-      return ur ? 'رابطہ: واٹس ایپ <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">0300 0616689</a> · دفتر: 055-4256189 · موبائل: 0313 6523428 · ای میل: info@sns-agro.com · پتہ: شیخوپورہ روڈ، منی اسٹیڈیم کے قریب، گوجرانوالہ۔'
-        : 'Contact us: WhatsApp <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">0300 0616689</a> · Office: 055-4256189 · Mobile: 0313 6523428 · Email: info@sns-agro.com · Sheikhupura Road Near Mini Stadium, Gujranwala.';
+      return ur ? 'رابطہ: واٹس ایپ <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a> · دفتر: +92 55 4256189 · موبائل: +92 313 6523428 · ای میل: info@sns-agro.com · پتہ: شیخوپورہ روڈ، منی اسٹیڈیم کے قریب، گوجرانوالہ۔'
+        : 'Contact us: WhatsApp <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a> · Office: +92 55 4256189 · Mobile: +92 313 6523428 · Email: info@sns-agro.com · Sheikhupura Road Near Mini Stadium, Gujranwala.';
     }
     if (has('owner', 'ceo', 'founder', 'director', 'مالک', 'بانی', 'ڈائریکٹر', 'قیادت')) {
       return ur ? 'ایس این ایس ایگرو کی قیادت: مسٹر ایم صابر رحمانی — بانی و سی ای او؛ مسٹر ایم عبداللہ صابر — منیجنگ ڈائریکٹر۔ تفصیل <a href="/about/">ہمارے بارے میں</a> صفحے پر ہے۔'
         : 'SnS Agro is led by Mr. M. Sabir Rehmani — Founder & CEO, and Mr. M. Abdullah Sabir — Managing Director (MD). See the <a href="/about/">About page</a>.';
     }
     if (has('deliver', 'delivery', 'ship', 'ڈیلیوری', 'ترسیل', 'بھیج')) {
-      return ur ? 'ڈیلیوری کی تفصیل آرڈر کے وقت کال یا واٹس ایپ پر طے ہوتی ہے۔ واٹس ایپ کریں: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">0300 0616689</a>۔'
-        : 'Delivery details are arranged at order time on call or WhatsApp. Message us: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">0300 0616689</a>.';
+      return ur ? 'ڈیلیوری کی تفصیل آرڈر کے وقت کال یا واٹس ایپ پر طے ہوتی ہے۔ واٹس ایپ کریں: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a>۔'
+        : 'Delivery details are arranged at order time on call or WhatsApp. Message us: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a>.';
     }
     if (has('yield', 'germination', 'result', 'پیداوار', 'اگانا', 'نتیجہ')) {
-      return ur ? 'پیداوار موسم، زمین اور دیکھ بھال پر منحصر ہوتی ہے، اس لیے ہم کوئی عددی دعویٰ نہیں کرتے۔ ہمارے بیج احتیاط سے منتخب اور آزمائے جاتے ہیں۔ مزید رہنمائی کے لیے کال کریں: 055-4256189۔'
-        : 'Yield depends on season, soil and care, so we do not make numeric claims. Our seeds are carefully selected and tested. For guidance, call 055-4256189.';
+      return ur ? 'پیداوار موسم، زمین اور دیکھ بھال پر منحصر ہوتی ہے، اس لیے ہم کوئی عددی دعویٰ نہیں کرتے۔ ہمارے بیج احتیاط سے منتخب اور آزمائے جاتے ہیں۔ مزید رہنمائی کے لیے کال کریں: +92 55 4256189۔'
+        : 'Yield depends on season, soil and care, so we do not make numeric claims. Our seeds are carefully selected and tested. For guidance, call +92 55 4256189.';
     }
     if (found.length && found.length < window.SNS.PRODUCTS.length && has('mirch', 'lauki', 'karela', 'jalapeno', 'pepper', 'gourd', 'مرچ', 'لوکی', 'کریلا', 'جالاپینو')) {
       return listProducts(found, ur ? 'یہ اقسام دستیاب ہیں:' : 'These varieties are available:');
@@ -79,11 +79,11 @@
         : 'Hello! I am the SnS Agro assistant. Ask me about our seeds, prices, or contact details.';
     }
     if (has('thank', 'شکریہ')) {
-      return ur ? 'آپ کا شکریہ! مزید کچھ چاہیے تو واٹس ایپ کریں: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">0300 0616689</a>۔'
-        : 'You are welcome! For anything else, WhatsApp us: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">0300 0616689</a>.';
+      return ur ? 'آپ کا شکریہ! مزید کچھ چاہیے تو واٹس ایپ کریں: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a>۔'
+        : 'You are welcome! For anything else, WhatsApp us: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a>.';
     }
-    return ur ? 'معذرت، یہ سمجھ نہیں آیا۔ آپ بیج کے نام (مثلاً لوکی، کریلا، مرچ)، قیمت، یا رابطے کے بارے میں پوچھ سکتے ہیں — یا براہ راست واٹس ایپ کریں: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">0300 0616689</a>۔'
-      : 'Sorry, I did not understand that. You can ask about seeds (e.g. lauki, karela, mirch), prices, or contact details — or WhatsApp us directly: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">0300 0616689</a>.';
+    return ur ? 'معذرت، یہ سمجھ نہیں آیا۔ آپ بیج کے نام (مثلاً لوکی، کریلا، مرچ)، قیمت، یا رابطے کے بارے میں پوچھ سکتے ہیں — یا براہ راست واٹس ایپ کریں: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a>۔'
+      : 'Sorry, I did not understand that. You can ask about seeds (e.g. lauki, karela, mirch), prices, or contact details — or WhatsApp us directly: <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a>.';
   }
 
   function send() {

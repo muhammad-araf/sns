@@ -1,7 +1,7 @@
 /* SnS Agro v2 — English / Urdu dictionary + language engine */
 window.I18N = {
   en: {
-    brand: "SNS AGRO",
+    brand: "SnS AGRO",
     nav_home: "Home", nav_products: "Products", nav_about: "About", nav_contact: "Contact",
     nav_all_seeds: "All Seeds", nav_enquiry: "Enquiry", nav_whatsapp: "WhatsApp Us",
     theme_black: "Black theme", theme_white: "White theme",
@@ -10,7 +10,7 @@ window.I18N = {
     hero_sub: "Welcome to SnS Agro Company Pvt. Ltd. — your trusted source for quality vegetable seeds, carefully selected, tested and packaged to help you grow healthy, productive crops.",
     hero_cta_products: "See Our Seeds ↗", hero_cta_wa: "WhatsApp Enquiry ↗",
     hero_check1: "✓ Carefully selected & tested", hero_check2: "✓ Enquiry on WhatsApp",
-    hero_card_title: "SNS AGRO", hero_card_sub: "OUR SEEDS AT A GLANCE", hero_live: "Available",
+    hero_card_title: "SnS AGRO", hero_card_sub: "OUR SEEDS AT A GLANCE", hero_live: "Available",
     hero_stat1_l: "Hybrid varieties", hero_stat2_l: "Crop categories",
     hero_stat1_s: "Ready to enquire", hero_stat2_s: "Hot Pepper · Lauki · Karela · Jalapeño",
     hero_card_note: "Quality seeds, more yields · SnS Agro Company",
@@ -93,6 +93,7 @@ window.I18N = {
     contact_page_lead: "Call, email or WhatsApp us — we confirm price and availability for every seed.",
     cc_visit: "Visit Us", cc_call: "Call Us", cc_wa: "WhatsApp", cc_email: "Email",
     cc_call_note: "Office & mobile", cc_wa_note: "Fastest for enquiries", cc_email_note: "We reply by email",
+    ph_whatsapp: "WhatsApp", ph_office: "Office", ph_call: "Call", ph_support: "Support",
     form_title: "Send an enquiry", form_name: "Your name", form_phone: "Your phone / WhatsApp number",
     form_seed: "Which seed are you interested in?", form_seed_any: "Not sure yet — general enquiry",
     form_msg: "Your message", form_msg_ph: "e.g. I need Black Hot-F1 seeds for this season…",
@@ -203,6 +204,7 @@ window.I18N = {
     contact_page_lead: "کال، ای میل یا واٹس ایپ کریں — ہم ہر بیج کی قیمت اور دستیابی کی تصدیق کرتے ہیں۔",
     cc_visit: "تشریف لائیں", cc_call: "کال کریں", cc_wa: "واٹس ایپ", cc_email: "ای میل",
     cc_call_note: "دفتر و موبائل", cc_wa_note: "انکوائری کے لیے تیز ترین", cc_email_note: "ہم ای میل پر جواب دیتے ہیں",
+    ph_whatsapp: "واٹس ایپ", ph_office: "دفتر", ph_call: "کال", ph_support: "سپورٹ",
     form_title: "انکوائری بھیجیں", form_name: "آپ کا نام", form_phone: "آپ کا فون / واٹس ایپ نمبر",
     form_seed: "آپ کس بیج میں دلچسپی رکھتے ہیں؟", form_seed_any: "ابھی یقین نہیں — عام انکوائری",
     form_msg: "آپ کا پیغام", form_msg_ph: "مثلاً مجھے اس موسم کے لیے بلیک ہاٹ ایف ون بیج چاہیے…",
