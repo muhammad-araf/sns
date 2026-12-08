@@ -53,8 +53,8 @@
         : 'Ordering is simple: (1) on the Products page, tap "Add to Enquiry" on the seeds you want, (2) open your Enquiry list, (3) tap "Send on WhatsApp". We will confirm price and availability.';
     }
     if (has('contact', 'phone', 'call', 'number', 'address', 'رابطہ', 'فون', 'نمبر', 'پتہ', 'ای میل')) {
-      return ur ? 'رابطہ: واٹس ایپ <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a> · دفتر: +92 55 4256189 · موبائل: +92 313 6523428 · ای میل: info@sns-agro.com · پتہ: شیخوپورہ روڈ، منی اسٹیڈیم کے قریب، گوجرانوالہ۔'
-        : 'Contact us: WhatsApp <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a> · Office: +92 55 4256189 · Mobile: +92 313 6523428 · Email: info@sns-agro.com · Sheikhupura Road Near Mini Stadium, Gujranwala.';
+      return ur ? 'رابطہ: واٹس ایپ <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a> · دفتر: +92 55 4256189 · موبائل: +92 313 6523428 · ای میل: support@sns-agro.com · پتہ: شیخوپورہ روڈ، منی اسٹیڈیم کے قریب، گوجرانوالہ۔'
+        : 'Contact us: WhatsApp <a href="' + window.SNS.waGeneral() + '" target="_blank" rel="noopener">+92 300 0616689</a> · Office: +92 55 4256189 · Mobile: +92 313 6523428 · Email: support@sns-agro.com · Sheikhupura Road Near Mini Stadium, Gujranwala.';
     }
     if (has('owner', 'ceo', 'founder', 'director', 'مالک', 'بانی', 'ڈائریکٹر', 'قیادت')) {
       return ur ? 'ایس این ایس ایگرو کی قیادت: مسٹر ایم صابر رحمانی — بانی و سی ای او؛ مسٹر ایم عبداللہ صابر — منیجنگ ڈائریکٹر۔ تفصیل <a href="/about/">ہمارے بارے میں</a> صفحے پر ہے۔'

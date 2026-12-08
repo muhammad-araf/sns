@@ -295,8 +295,8 @@ footer.site{border-top:1px solid var(--line);background:var(--card);color:var(--
 .social-btn svg{width:18px;height:18px;fill:currentColor}
 .social-label{font-size:.8rem;font-weight:700;color:var(--muted);margin-top:1.25rem}
 .chat-fab svg{width:18px;height:18px;flex-shrink:0}
-.watermark{letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px rgba(11,31,20,.14);user-select:none;font-weight:800;line-height:.85;white-space:nowrap;text-align:center;font-size:16vw;overflow:hidden}
-html.dark .watermark{-webkit-text-stroke:1px rgba(233,242,236,.12)}
+.watermark{letter-spacing:-.02em;color:rgba(22,163,74,.07);-webkit-text-stroke:1.5px rgba(11,110,63,.38);user-select:none;font-weight:800;line-height:.85;white-space:nowrap;text-align:center;font-size:16vw;overflow:hidden}
+html.dark .watermark{color:transparent;-webkit-text-stroke:1px rgba(233,242,236,.12)}
 html[lang="ur"] .watermark{font-family:var(--font-sans)}
 
 /* ---------- floating / drawer / modal / chatbot ---------- */
