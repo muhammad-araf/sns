@@ -155,7 +155,7 @@
   <section class="section">
     <div class="reveal split">
       <div class="grad-border stats-card">
-        <p class="eyebrow" data-i18n="stats_eyebrow">SnS Agro in numbers</p>
+        <p class="eyebrow" data-i18n="stats_eyebrow"><span class="sns-n">SnS</span> Agro in numbers</p>
         <div class="stats-grid">
           <div><span class="grad-text stat-num"><span class="counter" data-target="10">10</span></span><span class="stat-label" data-i18n="stat1">Hybrid Varieties</span></div>
           <div><span class="grad-text stat-num"><span class="counter" data-target="4">4</span></span><span class="stat-label" data-i18n="stat2">Crop Categories</span></div>
@@ -164,7 +164,7 @@
         </div>
       </div>
       <div>
-        <p class="eyebrow"><span class="grad-rule"></span> <span data-i18n="about_eyebrow">The SnS Agro difference</span></p>
+        <p class="eyebrow"><span class="grad-rule"></span> <span data-i18n="about_eyebrow">The <span class="sns-n">SnS</span> Agro difference</span></p>
         <h2 class="section-title mt-4"><span data-i18n="about_title_1">Quality seeds for</span> <span class="grad-text" data-i18n="about_title_2">every garden &amp; farm.</span></h2>
         <p class="lead mt-4" data-i18n="about_lead">Proudly supplying premium seeds for every garden. SnS Agro Company Pvt. Ltd. is dedicated to nurturing nature's bounty — cultivating dreams, one seed at a time.</p>
         <p class="lead mt-6" data-i18n="about_body">Our mission is to provide our customers with the best possible seeds to help them grow the healthiest and most delicious vegetables and grains. We are committed to delivering exceptional quality seeds that are carefully selected, tested, and packaged to ensure their viability and success.</p>
@@ -357,7 +357,7 @@
       </div>
     </div>
     <div class="footer-copy">
-      <p class="mono-label" data-i18n="footer_copy">© 2025 SnS Agro Company (Pvt.) Ltd. All rights reserved.</p>
+      <p class="mono-label" data-i18n="footer_copy">© 2025 <span class="sns-n">SnS</span> Agro Company (Pvt.) Ltd. All rights reserved.</p>
       <div class="footer-credit">
         <span data-i18n="footer_copy">© 2025 SnS Agro Company (Pvt.) Ltd. All rights reserved.</span>
         <span><span data-i18n="footer_credit">Developed by Tricky Tech |</span> <a href="tel:+923256126935">03256126935</a></span>
@@ -443,7 +443,7 @@
   var track = document.getElementById('marquee-track');
   function half(hidden){
     var s = '<span' + (hidden ? ' aria-hidden="true"' : '') + '>';
-    items.forEach(function(i){ s += '<span style="display:flex;align-items:center"><span class="marquee-item">' + i + '</span><span class="marquee-sep" aria-hidden="true">◆</span></span>'; });
+    items.forEach(function(i){ s += '<span style="display:flex;align-items:center"><span class="marquee-item">' + i.split('SnS').join('<span class="sns-n">SnS</span>') + '</span><span class="marquee-sep" aria-hidden="true">◆</span></span>'; });
     return s + '</span>';
   }
   track.innerHTML = half(false) + half(true);

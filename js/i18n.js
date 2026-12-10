@@ -240,7 +240,13 @@ window.applyLang = function () {
   document.documentElement.lang = lang === 'ur' ? 'ur' : 'en';
   document.documentElement.dir = lang === 'ur' ? 'rtl' : 'ltr';
   document.querySelectorAll('[data-i18n]').forEach(function (el) {
-    el.textContent = window.t(el.getAttribute('data-i18n'));
+    var v = window.t(el.getAttribute('data-i18n'));
+    if (v.indexOf('SnS') !== -1) {
+      el.innerHTML = v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .split('SnS').join('<span class="sns-n">SnS</span>');
+    } else {
+      el.textContent = v;
+    }
   });
   document.querySelectorAll('[data-i18n-ph]').forEach(function (el) {
     el.setAttribute('placeholder', window.t(el.getAttribute('data-i18n-ph')));
