@@ -31,7 +31,7 @@ Static hosting (Vercel/Netlify). `vercel.json` included for clean URLs.
 - Catalogue: 10 hybrid varieties / 4 crops (client's Ready packets)
 - Pack sizes shown only where published: Black Hot-F1 10g; Shaharyar-F1,
   S9711-F1, Ajooba-F1 50g
-- Contacts: WhatsApp 0300 0616689 · Office 055-4256189 · 0313 6523428 ·
+- Contacts: WhatsApp 0300 0616689 · Office 055-4256189 ·
   support@sns-agro.com · Sheikhupura Road Near Mini
   Stadium, Gujranwala
 
