@@ -227,6 +227,7 @@ html[dir="rtl"] .learn-link .arr{transform:scaleX(-1)}
 .team-card img.ph-abdullah{object-position:50% 50%}
 .team-card .bd{padding:1.1rem 1.25rem 1.5rem;flex:1;display:flex;flex-direction:column;justify-content:flex-start}
 .team-role{color:var(--g2);font-weight:700;font-size:.9rem;margin-top:.25rem}
+.team-bio{color:var(--muted);font-size:.92rem;line-height:1.65;margin-top:.55rem}
 
 /* page hero (inner pages) */
 .page-hero{padding:150px 1.5rem 0;text-align:center}
