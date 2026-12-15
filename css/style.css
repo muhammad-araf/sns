@@ -382,3 +382,25 @@ html[lang="ur"] .msg{line-height:2}
   .hero-photo img{height:200px}
   .chat-panel{bottom:5rem}
 }
+
+/* full logo incl. Seeds (2026-12-15 client changes) */
+.logo-chip--full img{width:52px;height:46px;object-fit:contain}
+.logo-chip--footer img{width:76px;height:67px}
+.logo-text{display:block;line-height:1.05}
+.logo-sub{display:block;margin-top:2px;font-size:.72rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--g2,#16a34a)}
+@media(max-width:640px){.logo-chip--full img{width:42px;height:37px}.logo-sub{font-size:.6rem;letter-spacing:.28em}}
+/* Company View scrolling picture slider (right to left) */
+.company-slider{direction:ltr;margin-top:3.5rem;overflow:hidden;border-radius:1.5rem;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent);
+  mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent)}
+.company-slider-track{display:flex;width:max-content;padding:.25rem 0;
+  animation:company-scroll 55s linear infinite;will-change:transform}
+.company-slider:hover .company-slider-track{animation-play-state:paused}
+@keyframes company-scroll{to{transform:translateX(-50%)}}
+.company-slide{flex:0 0 auto;margin-right:1.25rem;width:min(420px,82vw);border-radius:1.25rem;overflow:hidden;
+  border:1px solid var(--line);background:var(--card);box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.company-slide img{width:100%;height:280px;object-fit:cover;display:block}
+@media(max-width:640px){.company-slide{width:78vw}.company-slide img{height:210px}
+  .company-slider-track{animation-duration:40s}}
+@media(prefers-reduced-motion:reduce){.company-slider-track{animation:none}
+  .company-slider{overflow-x:auto}}

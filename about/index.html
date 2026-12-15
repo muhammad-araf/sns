@@ -18,13 +18,13 @@
     <div class="header-bar">
       <div class="header-row">
         <a href="/" class="logo-link" aria-label="SnS Agro home">
-          <span class="logo-chip"><img src="/images/sns-logo-mark.png" alt="SnS Agro logo" width="40" height="40"></span>
-          <span class="logo-text">SnS <span class="grad-text">AGRO</span></span>
+          <span class="logo-chip logo-chip--full"><img src="/images/sns-logo-full.png" alt="SnS Seeds — SnS Agro logo" width="52" height="46"></span>
+          <span class="logo-text">SnS <span class="grad-text">AGRO</span><span class="logo-sub">Seeds</span></span>
         </a>
         <nav class="main" aria-label="Main">
           <a href="/" data-i18n="nav_home">Home</a>
           <div class="nav-drop">
-            <button id="products-button" type="button" class="nav-btn" aria-haspopup="true" ><span data-i18n="nav_products">Products</span> <span aria-hidden="true">∨</span></button>
+            <button id="products-button" type="button" class="nav-btn" aria-haspopup="true" ><span data-i18n="nav_products">Product View</span> <span aria-hidden="true">∨</span></button>
             <div id="products-panel" class="drop-panel">
               <a href="/products/" data-i18n="nav_all_seeds">All Seeds</a>
               <a href="/products/?cat=Hot%20Pepper" data-i18n="cat_hot">Hot Pepper</a>
@@ -33,8 +33,8 @@
               <a href="/products/?cat=Bitter%20Gourd" data-i18n="cat_bitter">Bitter Gourd</a>
             </div>
           </div>
-          <a href="/about/" class="active" data-i18n="nav_about">About</a>
-          <a href="/contact/" data-i18n="nav_contact">Contact</a>
+          <a href="/about/" class="active" data-i18n="nav_about">About Us</a>
+          <a href="/contact/" data-i18n="nav_contact">Contact Us</a>
         </nav>
         <div class="header-actions">
           <div class="lang-toggle" role="group" aria-label="Language">
@@ -55,7 +55,7 @@
       <div id="mobile-menu" class="mobile-menu">
         <nav aria-label="Mobile">
           <a href="/" data-i18n="nav_home">Home</a>
-          <button id="mobile-products-button" type="button" style="background:none;border:none;font-weight:600;color:var(--ink);font-size:1rem;padding:0"><span data-i18n="nav_products">Products</span> ∨</button>
+          <button id="mobile-products-button" type="button" style="background:none;border:none;font-weight:600;color:var(--ink);font-size:1rem;padding:0"><span data-i18n="nav_products">Product View</span> ∨</button>
           <div id="mobile-products-panel" class="sub" style="display:none">
             <a href="/products/" data-i18n="nav_all_seeds">All Seeds</a>
             <a href="/products/?cat=Hot%20Pepper" data-i18n="cat_hot">Hot Pepper</a>
@@ -63,8 +63,8 @@
             <a href="/products/?cat=Jalape%C3%B1o" data-i18n="cat_jal">Jalapeño</a>
             <a href="/products/?cat=Bitter%20Gourd" data-i18n="cat_bitter">Bitter Gourd</a>
           </div>
-          <a href="/about/" class="active" data-i18n="nav_about">About</a>
-          <a href="/contact/" data-i18n="nav_contact">Contact</a>
+          <a href="/about/" class="active" data-i18n="nav_about">About Us</a>
+          <a href="/contact/" data-i18n="nav_contact">Contact Us</a>
           <div style="display:flex;align-items:center;gap:.75rem;margin-top:.5rem">
             <button type="button" class="icon-btn theme-toggle" aria-label="Switch to black theme">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -109,6 +109,60 @@
     </div>
   </section>
 
+  <section class="section">
+    <div class="center">
+      <p class="eyebrow"><span class="grad-rule"></span> <span data-i18n="leaders_eyebrow">Leadership</span> <span class="grad-rule"></span></p>
+      <h2 class="section-title mt-4 maxw-3xl mx-auto"><span data-i18n="leaders_title_1">Meet the people</span> <span class="grad-text" data-i18n="leaders_title_2">behind SnS Agro.</span></h2>
+      <p class="lead mt-4 maxw-2xl mx-auto" data-i18n="leaders_lead">Owner-led and proudly based in Gujranwala, Punjab.</p>
+    </div>
+    <div class="reveal" style="display:grid;gap:1.25rem;margin-top:3.5rem;max-width:52rem;margin-inline:auto;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <article class="team-card card-lift">
+        <div class="ph"><img class="ph-sabir" src="/images/owner-sabir-rehmani.jpg" alt="Mr. M. Sabir Rehmani" loading="lazy"></div>
+        <div class="bd"><h3 class="card-title">Mr. M. Sabir Rehmani</h3><p class="team-role" data-i18n="role_ceo">Founder &amp; CEO</p><p class="team-bio" data-i18n="bio_ceo">In business since 2000, he founded SnS Agro Company (Pvt.) Ltd. in Gujranwala, Punjab, and leads the company today.</p></div>
+      </article>
+      <article class="team-card card-lift">
+        <div class="ph"><img class="ph-abdullah" src="/images/owner-abdullah-sabir.jpg" alt="Mr. M. Abdullah Sabir" loading="lazy"></div>
+        <div class="bd"><h3 class="card-title">Mr. M. Abdullah Sabir</h3><p class="team-role" data-i18n="role_md">Managing Director (MD)</p><p class="team-bio" data-i18n="bio_md">He joined the family business in 2020 and, as Managing Director, oversees day-to-day operations and growth.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap" style="max-width:80rem">
+      <div class="center">
+        <p class="eyebrow"><span class="grad-rule"></span> <span data-i18n="company_view_eyebrow">Company View</span> <span class="grad-rule"></span></p>
+        <h2 class="section-title mt-4 maxw-3xl mx-auto"><span data-i18n="company_view_title_1">A look inside</span> <span class="grad-text" data-i18n="company_view_title_2">SnS Agro.</span></h2>
+        <p class="lead mt-4 maxw-2xl mx-auto" data-i18n="company_view_p">Farmer meetings, field days and moments with our growers — a glimpse of SnS Agro in action.</p>
+      </div>
+      <div class="company-slider" aria-label="Company View picture slider">
+        <div class="company-slider-track">
+          <figure class="company-slide"><img src="/images/company-view/company-01.jpg" alt="SnS Agro company view 1" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide"><img src="/images/company-view/company-02.jpg" alt="SnS Agro company view 2" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide"><img src="/images/company-view/company-03.jpg" alt="SnS Agro company view 3" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide"><img src="/images/company-view/company-04.jpg" alt="SnS Agro company view 4" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide"><img src="/images/company-view/company-05.jpg" alt="SnS Agro company view 5" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide"><img src="/images/company-view/company-06.jpg" alt="SnS Agro company view 6" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide"><img src="/images/company-view/company-07.jpg" alt="SnS Agro company view 7" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide"><img src="/images/company-view/company-08.jpg" alt="SnS Agro company view 8" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide"><img src="/images/company-view/company-09.jpg" alt="SnS Agro company view 9" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide"><img src="/images/company-view/company-10.jpg" alt="SnS Agro company view 10" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide"><img src="/images/company-view/company-11.jpg" alt="SnS Agro company view 11" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide" aria-hidden="true"><img src="/images/company-view/company-01.jpg" alt="" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide" aria-hidden="true"><img src="/images/company-view/company-02.jpg" alt="" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide" aria-hidden="true"><img src="/images/company-view/company-03.jpg" alt="" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide" aria-hidden="true"><img src="/images/company-view/company-04.jpg" alt="" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide" aria-hidden="true"><img src="/images/company-view/company-05.jpg" alt="" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide" aria-hidden="true"><img src="/images/company-view/company-06.jpg" alt="" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide" aria-hidden="true"><img src="/images/company-view/company-07.jpg" alt="" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide" aria-hidden="true"><img src="/images/company-view/company-08.jpg" alt="" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide" aria-hidden="true"><img src="/images/company-view/company-09.jpg" alt="" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide" aria-hidden="true"><img src="/images/company-view/company-10.jpg" alt="" loading="eager" width="1000" height="667"></figure>
+          <figure class="company-slide" aria-hidden="true"><img src="/images/company-view/company-11.jpg" alt="" loading="eager" width="1000" height="667"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section-tint">
     <div class="wrap" style="max-width:80rem">
       <div class="center">
@@ -139,30 +193,12 @@
         </article>
       </div>
     </div>
-  </section>
-
-  <section class="section">
-    <div class="center">
-      <p class="eyebrow"><span class="grad-rule"></span> <span data-i18n="leaders_eyebrow">Leadership</span> <span class="grad-rule"></span></p>
-      <h2 class="section-title mt-4 maxw-3xl mx-auto"><span data-i18n="leaders_title_1">Meet the people</span> <span class="grad-text" data-i18n="leaders_title_2">behind SnS Agro.</span></h2>
-      <p class="lead mt-4 maxw-2xl mx-auto" data-i18n="leaders_lead">Owner-led and proudly based in Gujranwala, Punjab.</p>
-    </div>
-    <div class="reveal" style="display:grid;gap:1.25rem;margin-top:3.5rem;max-width:52rem;margin-inline:auto;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
-      <article class="team-card card-lift">
-        <div class="ph"><img class="ph-sabir" src="/images/owner-sabir-rehmani.jpg" alt="Mr. M. Sabir Rehmani" loading="lazy"></div>
-        <div class="bd"><h3 class="card-title">Mr. M. Sabir Rehmani</h3><p class="team-role" data-i18n="role_ceo">Founder &amp; CEO</p><p class="team-bio" data-i18n="bio_ceo">In business since 2000, he founded SnS Agro Company (Pvt.) Ltd. in Gujranwala, Punjab, and leads the company today.</p></div>
-      </article>
-      <article class="team-card card-lift">
-        <div class="ph"><img class="ph-abdullah" src="/images/owner-abdullah-sabir.jpg" alt="Mr. M. Abdullah Sabir" loading="lazy"></div>
-        <div class="bd"><h3 class="card-title">Mr. M. Abdullah Sabir</h3><p class="team-role" data-i18n="role_md">Managing Director (MD)</p><p class="team-bio" data-i18n="bio_md">He joined the family business in 2020 and, as Managing Director, oversees day-to-day operations and growth.</p></div>
-      </article>
-    </div>
-    <div class="reveal cta-band">
+      <div class="reveal cta-band">
       <h3 data-i18n="cta1_title">Looking for quality seeds?</h3>
       <p data-i18n="cta1_p">Tell us which seeds you need.</p>
       <a href="/products/" class="btn-on-grad" data-i18n="see_all_seeds">See all seeds →</a>
     </div>
-  </section>
+</section>
 </main>
 
 <footer class="site">
@@ -181,8 +217,8 @@
     <div class="footer-grid">
       <div>
         <a href="/" class="logo-link" aria-label="SnS Agro home">
-          <span class="logo-chip"><img src="/images/sns-logo-mark.png" alt="SnS Agro logo" width="56" height="56" style="width:48px;height:48px"></span>
-          <span class="logo-text" style="font-size:1.5rem">SnS <span class="grad-text">AGRO</span></span>
+          <span class="logo-chip logo-chip--full logo-chip--footer"><img src="/images/sns-logo-full.png" alt="SnS Seeds — SnS Agro logo" width="76" height="67"></span>
+          <span class="logo-text" style="font-size:1.5rem">SnS <span class="grad-text">AGRO</span><span class="logo-sub">Seeds</span></span>
         </a>
         <p style="margin-top:1rem;max-width:24rem;font-size:1.125rem;font-weight:500;line-height:1.4" data-i18n="footer_tagline">Cultivating dreams, one seed at a time.</p>
         <p style="margin-top:1.25rem;font-size:.875rem">
@@ -204,9 +240,9 @@
         <span class="footer-rule" aria-hidden="true"></span>
         <ul>
           <li><a href="/" data-i18n="nav_home">Home</a></li>
-          <li><a href="/products/" data-i18n="nav_products">Products</a></li>
-          <li><a href="/about/" data-i18n="nav_about">About</a></li>
-          <li><a href="/contact/" data-i18n="nav_contact">Contact</a></li>
+          <li><a href="/products/" data-i18n="nav_products">Product View</a></li>
+          <li><a href="/about/" data-i18n="nav_about">About Us</a></li>
+          <li><a href="/contact/" data-i18n="nav_contact">Contact Us</a></li>
         </ul>
       </div>
       <div>
@@ -234,7 +270,6 @@
     <div class="footer-copy">
       <p class="mono-label" data-i18n="footer_copy">© 2025 <span class="sns-n">SnS</span> Agro Company (Pvt.) Ltd. All rights reserved.</p>
       <div class="footer-credit">
-        <span data-i18n="footer_copy">© 2025 SnS Agro Company (Pvt.) Ltd. All rights reserved.</span>
         <span><span data-i18n="footer_credit">Developed by Tricky Tech |</span> <a href="tel:+923256126935">03256126935</a></span>
       </div>
     </div>

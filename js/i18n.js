@@ -2,7 +2,7 @@
 window.I18N = {
   en: {
     brand: "SnS AGRO",
-    nav_home: "Home", nav_products: "Products", nav_about: "About", nav_contact: "Contact",
+    nav_home: "Home", nav_products: "Product View", nav_about: "About Us", nav_contact: "Contact Us",
     nav_all_seeds: "All Seeds", nav_enquiry: "Enquiry", nav_whatsapp: "WhatsApp Us",
     theme_black: "Black theme", theme_white: "White theme",
     hero_eyebrow: "HYBRID SEEDS • GUJRANWALA • PAKISTAN",
@@ -90,6 +90,10 @@ window.I18N = {
     about_p3: "We meticulously select and source our seeds from renowned breeders and trusted suppliers. Our team rigorously tests and evaluates each seed variety to ensure its purity and overall quality — so when you choose SnS Agro, you invest in seeds that are reliable and resilient, for farmers, home gardeners and seed distributors alike.",
     why_eyebrow: "Why SnS Agro", why_title_1: "Quality seeds,", why_title_2: "more yields.",
     why_p: "Quality seeds play a crucial role in successful farming. Superior seeds bring desirable traits such as disease resistance, adaptability to specific climates, and improved yield potential — meticulously bred and selected for healthier, more productive crops.",
+    company_view_eyebrow: "Company View", company_view_title_1: "A look inside", company_view_title_2: "SnS Agro.",
+    company_view_p: "Farmer meetings, field days and moments with our growers — a glimpse of SnS Agro in action.",
+    cv_cap1: "SnS Agro Company", cv_cap2: "Our Hybrid Seeds", cv_cap3: "Hot Pepper Varieties",
+    cv_cap4: "Bottle Gourd Varieties", cv_cap5: "Bitter Gourd Varieties", cv_cap6: "Quality & Packaging",
     // contact page
     contact_page_eyebrow: "Contact Us", contact_page_title_1: "Talk to", contact_page_title_2: "SnS Agro.",
     contact_page_lead: "Call, email or WhatsApp us — we confirm price and availability for every seed.",
@@ -118,7 +122,7 @@ window.I18N = {
   },
   ur: {
     brand: "ایس این ایس ایگرو",
-    nav_home: "ہوم", nav_products: "مصنوعات", nav_about: "ہمارے بارے میں", nav_contact: "رابطہ",
+    nav_home: "ہوم", nav_products: "مصنوعات دیکھیں", nav_about: "ہمارے بارے میں", nav_contact: "رابطہ کریں",
     nav_all_seeds: "تمام بیج", nav_enquiry: "انکوائری", nav_whatsapp: "واٹس ایپ کریں",
     theme_black: "کالا تھیم", theme_white: "سفید تھیم",
     hero_eyebrow: "ہائبرڈ بیج • گوجرانوالہ • پاکستان",
@@ -204,6 +208,10 @@ window.I18N = {
     about_p3: "ہم اپنے بیج معروف بریڈرز اور قابلِ اعتماد سپلائرز سے احتیاط سے منتخب کرتے ہیں۔ ہماری ٹیم ہر قسم کی سختی سے جانچ کرتی ہے تاکہ اس کی خالصیت اور مجموعی معیار یقینی بنایا جا سکے — لہٰذا جب آپ ایس این ایس ایگرو کا انتخاب کرتے ہیں تو آپ قابلِ بھروسہ بیج میں سرمایہ کاری کرتے ہیں، کسانوں، گھریلو باغبانوں اور بیج ڈسٹری بیوٹرز سب کے لیے۔",
     why_eyebrow: "ایس این ایس ایگرو ہی کیوں", why_title_1: "معیاری بیج،", why_title_2: "زیادہ پیداوار۔",
     why_p: "معیاری بیج کامیاب کاشت میں اہم کردار ادا کرتے ہیں۔ بہترین بیج بیماریوں کے خلاف مزاحمت، مختلف آب و ہوا سے مطابقت اور بہتر پیداوار جیسی خصوصیات لاتے ہیں — صحت مند اور زیادہ پیداواری فصلوں کے لیے احتیاط سے تیار اور منتخب کیے گئے۔",
+    company_view_eyebrow: "کمپنی کا منظر", company_view_title_1: "ایس این ایس ایگرو کی", company_view_title_2: "ایک جھلک۔",
+    company_view_p: "کسانوں کی ملاقاتیں، فیلڈ ڈے اور اپنے کاشتکاروں کے ساتھ لمحات — ایس این ایس ایگرو کی ایک جھلک۔",
+    cv_cap1: "ایس این ایس ایگرو کمپنی", cv_cap2: "ہمارے ہائبرڈ بیج", cv_cap3: "مرچ کی اقسام",
+    cv_cap4: "لوکی کی اقسام", cv_cap5: "کریلے کی اقسام", cv_cap6: "معیار اور پیکنگ",
     contact_page_eyebrow: "رابطہ کریں", contact_page_title_1: "ایس این ایس ایگرو سے", contact_page_title_2: "بات کریں۔",
     contact_page_lead: "کال، ای میل یا واٹس ایپ کریں — ہم ہر بیج کی قیمت اور دستیابی کی تصدیق کرتے ہیں۔",
     cc_visit: "تشریف لائیں", cc_call: "کال کریں", cc_wa: "واٹس ایپ", cc_email: "ای میل",
