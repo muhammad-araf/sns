@@ -6,7 +6,22 @@ window.SNS = (function () {
     { key: 'Hot Pepper', tkey: 'cat_hot', desc: 'cat_hot_desc', img: '/images/hot-pepper-black-hot.jpg' },
     { key: 'Bottle Gourd', tkey: 'cat_bottle', desc: 'cat_bottle_desc', img: '/images/bottle-gourd-shaharyar.jpg' },
     { key: 'Jalapeño', tkey: 'cat_jal', desc: 'cat_jal_desc', img: '/images/jalapeno-sns-1189.jpg' },
-    { key: 'Bitter Gourd', tkey: 'cat_bitter', desc: 'cat_bitter_desc', img: '/images/bitter-gourd-sns-2112.jpg' }
+    { key: 'Bitter Gourd', tkey: 'cat_bitter', desc: 'cat_bitter_desc', img: '/images/bitter-gourd-sns-2112.jpg' },
+    { key: 'Sweet Pepper', tkey: 'cat_sweet', desc: 'cat_sweet_desc', img: '/images/sweet-pepper-sns-989.jpg' },
+    { key: 'Watermelon', tkey: 'cat_watermelon', desc: 'cat_watermelon_desc', img: '/images/watermelon-big-hero.jpg' },
+    { key: 'Tomato', tkey: 'cat_tomato', desc: 'cat_tomato_desc', img: '/images/tomato-tufan.jpg' },
+    { key: 'Onion', tkey: 'cat_onion', desc: 'cat_onion_desc', img: '/images/onion-sns-6689.jpg' },
+    { key: 'Melon', tkey: 'cat_melon', desc: 'cat_melon_desc', img: '/images/melon-golden-pearl.jpg' },
+    { key: 'Cucumber', tkey: 'cat_cucumber', desc: 'cat_cucumber_desc', img: '/images/cucumber-maqsood.jpg' },
+    { key: 'Okra', tkey: 'cat_okra', desc: 'cat_okra_desc', img: '/images/okra-beauty-queen.jpg' },
+    { key: 'Pumpkin', tkey: 'cat_pumpkin', desc: 'cat_pumpkin_desc', img: '/images/pumpkin-wrestler.jpg' },
+    { key: 'Ridge Gourd', tkey: 'cat_ridge', desc: 'cat_ridge_desc', img: '/images/ridge-gourd-nazoo.jpg' },
+    { key: 'Sponge Gourd', tkey: 'cat_sponge', desc: 'cat_sponge_desc', img: '/images/sponge-gourd-e1112.jpg' },
+    { key: 'Squash', tkey: 'cat_squash', desc: 'cat_squash_desc', img: '/images/squash-sprinter.jpg' },
+    { key: 'Corn', tkey: 'cat_corn', desc: 'cat_corn_desc', img: '/images/corn-am-786.jpg' },
+    { key: 'Cauliflower', tkey: 'cat_cauliflower', desc: 'cat_cauliflower_desc', img: '/images/cauliflower-super-white.jpg' },
+    { key: 'Cabbage', tkey: 'cat_cabbage', desc: 'cat_cabbage_desc', img: '/images/cabbage-1214.jpg' },
+    { key: 'Eggplant', tkey: 'cat_eggplant', desc: 'cat_eggplant_desc', img: '/images/eggplant-sns-786.jpg' }
   ];
 
   function v(id, cat, variety, pack, img) {
@@ -23,10 +38,52 @@ window.SNS = (function () {
     v('bottle-gourd-s9711', 'Bottle Gourd', 'S9711-F1', '50g', '/images/bottle-gourd-s9711.jpg'),
     v('bottle-gourd-ajooba', 'Bottle Gourd', 'Ajooba-F1', '50g', '/images/bottle-gourd-ajooba.jpg'),
     v('jalapeno-sns-1189', 'Jalapeño', 'SnS 1189-F1', null, '/images/jalapeno-sns-1189.jpg'),
-    v('bitter-gourd-sns-2112', 'Bitter Gourd', 'SnS 2112', null, '/images/bitter-gourd-sns-2112.jpg')
+    v('bitter-gourd-sns-2112', 'Bitter Gourd', 'SnS 2112', null, '/images/bitter-gourd-sns-2112.jpg'),
+    v('sweet-pepper-sns-989', 'Sweet Pepper', 'SnS 989-F1', '1000 seeds', '/images/sweet-pepper-sns-989.jpg'),
+    v('watermelon-big-hero', 'Watermelon', 'Big Hero-F1', '100g', '/images/watermelon-big-hero.jpg'),
+    v('sweet-pepper-dil-raj', 'Sweet Pepper', 'Dil Raj-F1', '1000 seeds', '/images/sweet-pepper-dil-raj.jpg'),
+    v('sweet-pepper-komal', 'Sweet Pepper', 'Komal-F1', '10g', '/images/sweet-pepper-komal.jpg'),
+    v('watermelon-president', 'Watermelon', 'President-F1', '100g', '/images/watermelon-president.jpg'),
+    v('watermelon-anmol-beauty', 'Watermelon', 'Anmol Beauty-F1', '100g', '/images/watermelon-anmol-beauty.jpg'),
+    v('watermelon-super-beauty', 'Watermelon', 'Super Beauty-F1', '100g', '/images/watermelon-super-beauty.jpg'),
+    v('watermelon-tom-cruise', 'Watermelon', 'Tom Cruise-F1', '100g', '/images/watermelon-tom-cruise.jpg'),
+    v('tomato-sns-8089', 'Tomato', 'SnS 8089', '2500 seeds', '/images/tomato-sns-8089.jpg'),
+    v('tomato-sns-7089', 'Tomato', 'SnS 7089', '2500 seeds', '/images/tomato-sns-7089.jpg'),
+    v('tomato-sns-6089', 'Tomato', 'SnS 6089', '2500 seeds', '/images/tomato-sns-6089.jpg'),
+    v('tomato-fighter', 'Tomato', 'Fighter-F1', '2500 seeds', '/images/tomato-fighter.jpg'),
+    v('tomato-tufan', 'Tomato', 'Tufan-F1', '2500 seeds', '/images/tomato-tufan.jpg'),
+    v('onion-early-king', 'Onion', 'Early King (Selection)', '1kg', '/images/onion-early-king.jpg'),
+    v('onion-super-early', 'Onion', 'Super Early (Selection)', '1kg', '/images/onion-super-early.jpg'),
+    v('onion-golden-sun', 'Onion', 'Golden Sun (Selection)', '1kg', '/images/onion-golden-sun.jpg'),
+    v('onion-sns-6689', 'Onion', 'SnS 6689-F1', '1kg', '/images/onion-sns-6689.jpg'),
+    v('melon-golden-pearl', 'Melon', 'Golden Pearl-F1', '1000 seeds', '/images/melon-golden-pearl.jpg'),
+    v('melon-white-gold', 'Melon', 'White Gold-F1', '100g', '/images/melon-white-gold.jpg'),
+    v('melon-golden-chance', 'Melon', 'Golden Chance-F1', '1000 seeds', '/images/melon-golden-chance.jpg'),
+    v('melon-richer', 'Melon', 'Richer-F1', '1000 seeds', '/images/melon-richer.jpg'),
+    v('melon-topper', 'Melon', 'Topper-F1', '1000 seeds', '/images/melon-topper.jpg'),
+    v('cucumber-maqsood', 'Cucumber', 'Maqsood-F1', '1000 seeds', '/images/cucumber-maqsood.jpg'),
+    v('cucumber-a1', 'Cucumber', 'A1-F1', '1000 seeds', '/images/cucumber-a1.jpg'),
+    v('cucumber-sns-500', 'Cucumber', 'SnS 500-F1', '1000 seeds', '/images/cucumber-sns-500.jpg'),
+    v('okra-beauty-queen', 'Okra', 'Beauty Queen-F1', '100g', '/images/okra-beauty-queen.jpg'),
+    v('okra-khanam', 'Okra', 'Khanam', '1kg', '/images/okra-khanam.jpg'),
+    v('okra-nasheeli', 'Okra', 'Nasheeli', '1kg', '/images/okra-nasheeli.jpg'),
+    v('pumpkin-wrestler', 'Pumpkin', 'Wrestler-F1', '50g', '/images/pumpkin-wrestler.jpg'),
+    v('ridge-gourd-nazoo', 'Ridge Gourd', 'Nazoo-F1', '50g', '/images/ridge-gourd-nazoo.jpg'),
+    v('sponge-gourd-e1112', 'Sponge Gourd', 'E1112-F1', '50g', '/images/sponge-gourd-e1112.jpg'),
+    v('sponge-gourd-s1109', 'Sponge Gourd', 'S1109-F1', '50g', '/images/sponge-gourd-s1109.jpg'),
+    v('squash-sprinter', 'Squash', 'Sprinter-F1', '100g', '/images/squash-sprinter.jpg'),
+    v('squash-himalya', 'Squash', 'Himalya-F1', '500 seeds', '/images/squash-himalya.jpg'),
+    v('squash-triple-ball', 'Squash', 'Triple Ball-F1', '100g', '/images/squash-triple-ball.jpg'),
+    v('squash-sundar-ball', 'Squash', 'Sundar Ball-F1', '100g', '/images/squash-sundar-ball.jpg'),
+    v('corn-am-786', 'Corn', 'AM 786-F1', '35000 seeds', '/images/corn-am-786.jpg'),
+    v('cauliflower-super-white', 'Cauliflower', 'Super White-F1', '10g', '/images/cauliflower-super-white.jpg'),
+    v('cauliflower-kundan', 'Cauliflower', 'Kundan-F1', '10g', '/images/cauliflower-kundan.jpg'),
+    v('cabbage-1214', 'Cabbage', '1214-F1', '10g', '/images/cabbage-1214.jpg'),
+    v('eggplant-sns-786', 'Eggplant', 'SnS 786-F1', '10g', '/images/eggplant-sns-786.jpg'),
+    v('eggplant-sns-5055', 'Eggplant', 'SnS 5055-F1', '10g', '/images/eggplant-sns-5055.jpg')
   ];
 
-  var BEST = { 'Hot Pepper': 'best_hot', 'Bottle Gourd': 'best_bottle', 'Jalapeño': 'best_jal', 'Bitter Gourd': 'best_bitter' };
+  var BEST = { 'Hot Pepper': 'best_hot', 'Bottle Gourd': 'best_bottle', 'Jalapeño': 'best_jal', 'Bitter Gourd': 'best_bitter', 'Sweet Pepper': 'best_sweet', 'Watermelon': 'best_watermelon', 'Tomato': 'best_tomato', 'Onion': 'best_onion', 'Melon': 'best_melon', 'Cucumber': 'best_cucumber', 'Okra': 'best_okra', 'Pumpkin': 'best_pumpkin', 'Ridge Gourd': 'best_ridge', 'Sponge Gourd': 'best_sponge', 'Squash': 'best_squash', 'Corn': 'best_corn', 'Cauliflower': 'best_cauliflower', 'Cabbage': 'best_cabbage', 'Eggplant': 'best_eggplant' };
 
   function catTkey(cat) { var c = CATS.filter(function (x) { return x.key === cat; })[0]; return c ? c.tkey : cat; }
   function catName(cat) { return window.t(catTkey(cat)); }
@@ -40,7 +97,22 @@ window.SNS = (function () {
     'Hot Pepper': ['hot pepper', 'hot peppers', 'mirch', 'mirchi', 'chilli', 'chillies', 'chili', 'مرچ', 'ہری مرچ'],
     'Bottle Gourd': ['bottle gourd', 'lauki', 'loki', 'لوکی'],
     'Jalapeño': ['jalapeno', 'jalapeño', 'جالاپینو'],
-    'Bitter Gourd': ['bitter gourd', 'karela', 'کریلا']
+    'Bitter Gourd': ['bitter gourd', 'karela', 'کریلا'],
+    'Sweet Pepper': ['sweet pepper', 'shimla', 'capsicum', 'شملہ مرچ', 'شملہ'],
+    'Watermelon': ['watermelon', 'tarbooz', 'تروبز', 'تربوز'],
+    'Tomato': ['tomato', 'tamatar', 'ٹماٹر'],
+    'Onion': ['onion', 'piyaz', 'pyaz', 'پیاز'],
+    'Melon': ['melon', 'muskmelon', 'kharboza', 'kharbooza', 'خربوزہ'],
+    'Cucumber': ['cucumber', 'kheera', 'khira', 'کھیرا'],
+    'Okra': ['okra', 'bhindi', 'بھنڈی'],
+    'Pumpkin': ['pumpkin', 'kaddu', 'کدو'],
+    'Ridge Gourd': ['ridge gourd', 'tori', 'توری'],
+    'Sponge Gourd': ['sponge gourd', 'ghiya tori', 'گھیا توری'],
+    'Squash': ['squash', 'اسکواش'],
+    'Corn': ['corn', 'maize', 'makai', 'مکئی'],
+    'Cauliflower': ['cauliflower', 'phool gobhi', 'gobhi', 'پھول گوبھی'],
+    'Cabbage': ['cabbage', 'band gobhi', 'بند گوبھی'],
+    'Eggplant': ['eggplant', 'brinjal', 'baingan', 'بینگن']
   };
   function norm(s) {
     return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
@@ -48,7 +120,6 @@ window.SNS = (function () {
   function searchProducts(q) {
     var nq = norm(q);
     if (!nq) return PRODUCTS.slice();
-    if (nq.indexOf('shimla') !== -1 || nq.indexOf('شملہ') !== -1) return []; // sweet pepper not in catalogue
     return PRODUCTS.filter(function (p) {
       var hay = norm(p.name + ' ' + p.variety + ' ' + p.cat + ' sns hybrid seed');
       if (hay.indexOf(nq) !== -1) return true;
@@ -183,22 +254,69 @@ window.SNS = (function () {
       : '<div class="empty-state" style="grid-column:1/-1"><p><strong>' + window.t('no_results') + '</strong></p><p>' + window.t('no_results_hint') + '</p></div>';
     var note = document.getElementById('results-note');
     if (note) note.textContent = list.length + ' ' + window.t('shown_note');
-    document.querySelectorAll('.cat-chip').forEach(function (c) {
-      c.classList.toggle('active', c.getAttribute('data-cat') === state.cat);
+    document.querySelectorAll('.cat-dd-opt').forEach(function (c) {
+      var on = c.getAttribute('data-cat') === state.cat;
+      c.classList.toggle('active', on);
+      c.setAttribute('aria-selected', on ? 'true' : 'false');
     });
+    updateCatButton();
+  }
+  function catCount(key) {
+    return key === 'All' ? PRODUCTS.length
+      : PRODUCTS.filter(function (p) { return p.cat === key; }).length;
+  }
+  function catIcon(key) {
+    if (key === 'All') return '/images/sns-logo-mark.png';
+    var slug = key.toLowerCase().replace('ñ', 'n').replace(/[^a-z0-9]+/g, '-');
+    return '/images/icons/' + slug + '.jpg';
+  }
+  function catLabel(key) { return key === 'All' ? window.t('filter_all') : catName(key); }
+  function updateCatButton() {
+    var btn = document.getElementById('cat-dd-btn');
+    if (!btn) return;
+    var img = btn.querySelector('.cat-dd-icon');
+    img.src = catIcon(state.cat);
+    img.classList.toggle('cat-dd-icon--all', state.cat === 'All');
+    btn.querySelector('.cat-dd-label').textContent = catLabel(state.cat);
+    btn.querySelector('.cat-dd-count').textContent = catCount(state.cat);
+  }
+  function closeCatDropdown() {
+    var box = document.getElementById('cat-dropdown');
+    if (!box) return;
+    box.classList.remove('open');
+    var btn = document.getElementById('cat-dd-btn');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
   }
   function renderChips() {
-    var box = document.getElementById('cat-chips');
+    var box = document.getElementById('cat-dropdown');
     if (!box) return;
-    var html = '<button class="cat-chip" data-cat="All">' + window.t('filter_all') + ' (' + PRODUCTS.length + ')</button>';
-    CATS.forEach(function (c) {
-      var n = PRODUCTS.filter(function (p) { return p.cat === c.key; }).length;
-      html += '<button class="cat-chip" data-cat="' + c.key + '">' + window.t(c.tkey) + ' (' + n + ')</button>';
+    function opt(key) {
+      return '<button type="button" class="cat-dd-opt" role="option" aria-selected="false" data-cat="' + key + '">' +
+        '<img class="cat-dd-icon' + (key === 'All' ? ' cat-dd-icon--all' : '') + '" src="' + catIcon(key) + '" alt="" loading="lazy">' +
+        '<span class="cat-dd-label">' + catLabel(key) + '</span>' +
+        '<span class="cat-dd-count">' + catCount(key) + '</span>' +
+        '<span class="cat-dd-check" aria-hidden="true">\u2713</span></button>';
+    }
+    box.innerHTML =
+      '<button type="button" class="cat-dd-btn" id="cat-dd-btn" aria-haspopup="listbox" aria-expanded="false">' +
+      '<img class="cat-dd-icon cat-dd-icon--all" src="' + catIcon(state.cat) + '" alt="">' +
+      '<span class="cat-dd-label"></span><span class="cat-dd-count"></span>' +
+      '<svg class="cat-dd-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>' +
+      '<div class="cat-dd-panel" role="listbox">' + opt('All') +
+      CATS.map(function (c) { return opt(c.key); }).join('') + '</div>';
+    var btn = document.getElementById('cat-dd-btn');
+    btn.addEventListener('click', function () {
+      var open = box.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
-    box.innerHTML = html;
-    box.querySelectorAll('.cat-chip').forEach(function (c) {
-      c.addEventListener('click', function () { state.cat = c.getAttribute('data-cat'); renderStore(); });
+    box.querySelectorAll('.cat-dd-opt').forEach(function (c) {
+      c.addEventListener('click', function () {
+        state.cat = c.getAttribute('data-cat');
+        closeCatDropdown();
+        renderStore();
+      });
     });
+    updateCatButton();
   }
 
   /* ---------- home renders ---------- */
@@ -267,7 +385,8 @@ window.SNS = (function () {
       }
       if (e.target.closest('[data-m-add]')) { addToSatchel(modalId, modalQty); closeModal(); openSatchel(); }
     });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeSatchel(); closeModal(); } });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeSatchel(); closeModal(); closeCatDropdown(); } });
+    document.addEventListener('click', function (e) { if (!e.target.closest('#cat-dropdown')) closeCatDropdown(); });
     document.addEventListener('langchange', function () {
       renderChips(); renderStore(); renderHome(); renderSatchel();
       document.querySelectorAll('[data-wa-general]').forEach(function (a) { a.href = waGeneral(); });
