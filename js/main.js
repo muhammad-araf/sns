@@ -32,12 +32,43 @@
     var mProdPanel = document.getElementById('mobile-products-panel');
     if (mProd && mProdPanel) mProd.addEventListener('click', function () { mProdPanel.classList.toggle('open'); mProdPanel.style.display = mProdPanel.classList.contains('open') ? 'flex' : 'none'; });
 
-    /* desktop dropdown */
+    /* desktop dropdown: opens instantly on hover, short grace on leave */
     var pBtn = document.getElementById('products-button');
     var pPanel = document.getElementById('products-panel');
     if (pBtn && pPanel) {
-      pBtn.addEventListener('click', function (e) { e.stopPropagation(); pPanel.classList.toggle('open'); });
-      document.addEventListener('click', function () { pPanel.classList.remove('open'); });
+      var pWrap = pBtn.closest('.nav-drop') || pBtn.parentElement;
+      var closeTimer = null;
+      function openPanel() {
+        if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+        pPanel.classList.add('open');
+        pBtn.setAttribute('aria-expanded', 'true');
+      }
+      function closePanel() {
+        if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+        pPanel.classList.remove('open');
+        pBtn.setAttribute('aria-expanded', 'false');
+      }
+      function scheduleClose() {
+        if (closeTimer) clearTimeout(closeTimer);
+        closeTimer = setTimeout(closePanel, 150);
+      }
+      pBtn.setAttribute('aria-expanded', 'false');
+      pWrap.addEventListener('mouseenter', openPanel);
+      pWrap.addEventListener('mouseleave', scheduleClose);
+      pWrap.addEventListener('focusin', openPanel);
+      pWrap.addEventListener('focusout', function (e) {
+        if (!pWrap.contains(e.relatedTarget)) closePanel();
+      });
+      pBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (pPanel.classList.contains('open')) closePanel(); else openPanel();
+      });
+      document.addEventListener('click', function (e) {
+        if (!pWrap.contains(e.target)) closePanel();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closePanel();
+      });
     }
 
     /* scroll progress + to-top */

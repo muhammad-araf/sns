@@ -29,59 +29,71 @@ window.SNS = (function () {
       name: 'Hybrid ' + cat + ' — ' + variety };
   }
   var PRODUCTS = [
-    v('hot-pepper-sadaa-bahaar', 'Hot Pepper', 'Sadaa Bahaar-F1', null, '/images/hot-pepper-sadaa-bahaar.jpg'),
-    v('hot-pepper-hot-100', 'Hot Pepper', 'Hot 100-F1', null, '/images/hot-pepper-hot-100.jpg'),
-    v('hot-pepper-desi-rani', 'Hot Pepper', 'Desi Rani-F1', null, '/images/hot-pepper-desi-rani.jpg'),
-    v('hot-pepper-black-hot', 'Hot Pepper', 'Black Hot-F1', '10g', '/images/hot-pepper-black-hot.jpg'),
-    v('bottle-gourd-f1002', 'Bottle Gourd', 'F-1002', null, '/images/bottle-gourd-f1002.jpg'),
-    v('bottle-gourd-shaharyar', 'Bottle Gourd', 'Shaharyar-F1', '50g', '/images/bottle-gourd-shaharyar.jpg'),
-    v('bottle-gourd-s9711', 'Bottle Gourd', 'S9711-F1', '50g', '/images/bottle-gourd-s9711.jpg'),
-    v('bottle-gourd-ajooba', 'Bottle Gourd', 'Ajooba-F1', '50g', '/images/bottle-gourd-ajooba.jpg'),
-    v('jalapeno-sns-1189', 'Jalapeño', 'SnS 1189-F1', null, '/images/jalapeno-sns-1189.jpg'),
-    v('bitter-gourd-sns-2112', 'Bitter Gourd', 'SnS 2112', null, '/images/bitter-gourd-sns-2112.jpg'),
-    v('sweet-pepper-sns-989', 'Sweet Pepper', 'SnS 989-F1', '1000 seeds', '/images/sweet-pepper-sns-989.jpg'),
-    v('watermelon-big-hero', 'Watermelon', 'Big Hero-F1', '100g', '/images/watermelon-big-hero.jpg'),
-    v('sweet-pepper-dil-raj', 'Sweet Pepper', 'Dil Raj-F1', '1000 seeds', '/images/sweet-pepper-dil-raj.jpg'),
-    v('sweet-pepper-komal', 'Sweet Pepper', 'Komal-F1', '10g', '/images/sweet-pepper-komal.jpg'),
-    v('watermelon-president', 'Watermelon', 'President-F1', '100g', '/images/watermelon-president.jpg'),
-    v('watermelon-anmol-beauty', 'Watermelon', 'Anmol Beauty-F1', '100g', '/images/watermelon-anmol-beauty.jpg'),
-    v('watermelon-super-beauty', 'Watermelon', 'Super Beauty-F1', '100g', '/images/watermelon-super-beauty.jpg'),
-    v('watermelon-tom-cruise', 'Watermelon', 'Tom Cruise-F1', '100g', '/images/watermelon-tom-cruise.jpg'),
-    v('tomato-sns-8089', 'Tomato', 'SnS 8089', '2500 seeds', '/images/tomato-sns-8089.jpg'),
-    v('tomato-sns-7089', 'Tomato', 'SnS 7089', '2500 seeds', '/images/tomato-sns-7089.jpg'),
-    v('tomato-sns-6089', 'Tomato', 'SnS 6089', '2500 seeds', '/images/tomato-sns-6089.jpg'),
-    v('tomato-fighter', 'Tomato', 'Fighter-F1', '2500 seeds', '/images/tomato-fighter.jpg'),
-    v('tomato-tufan', 'Tomato', 'Tufan-F1', '2500 seeds', '/images/tomato-tufan.jpg'),
-    v('onion-early-king', 'Onion', 'Early King (Selection)', '1kg', '/images/onion-early-king.jpg'),
-    v('onion-super-early', 'Onion', 'Super Early (Selection)', '1kg', '/images/onion-super-early.jpg'),
-    v('onion-golden-sun', 'Onion', 'Golden Sun (Selection)', '1kg', '/images/onion-golden-sun.jpg'),
-    v('onion-sns-6689', 'Onion', 'SnS 6689-F1', '1kg', '/images/onion-sns-6689.jpg'),
-    v('melon-golden-pearl', 'Melon', 'Golden Pearl-F1', '1000 seeds', '/images/melon-golden-pearl.jpg'),
-    v('melon-white-gold', 'Melon', 'White Gold-F1', '100g', '/images/melon-white-gold.jpg'),
-    v('melon-golden-chance', 'Melon', 'Golden Chance-F1', '1000 seeds', '/images/melon-golden-chance.jpg'),
-    v('melon-richer', 'Melon', 'Richer-F1', '1000 seeds', '/images/melon-richer.jpg'),
-    v('melon-topper', 'Melon', 'Topper-F1', '1000 seeds', '/images/melon-topper.jpg'),
-    v('cucumber-maqsood', 'Cucumber', 'Maqsood-F1', '1000 seeds', '/images/cucumber-maqsood.jpg'),
-    v('cucumber-a1', 'Cucumber', 'A1-F1', '1000 seeds', '/images/cucumber-a1.jpg'),
-    v('cucumber-sns-500', 'Cucumber', 'SnS 500-F1', '1000 seeds', '/images/cucumber-sns-500.jpg'),
-    v('okra-beauty-queen', 'Okra', 'Beauty Queen-F1', '100g', '/images/okra-beauty-queen.jpg'),
-    v('okra-khanam', 'Okra', 'Khanam', '1kg', '/images/okra-khanam.jpg'),
-    v('okra-nasheeli', 'Okra', 'Nasheeli', '1kg', '/images/okra-nasheeli.jpg'),
-    v('pumpkin-wrestler', 'Pumpkin', 'Wrestler-F1', '50g', '/images/pumpkin-wrestler.jpg'),
-    v('ridge-gourd-nazoo', 'Ridge Gourd', 'Nazoo-F1', '50g', '/images/ridge-gourd-nazoo.jpg'),
-    v('sponge-gourd-e1112', 'Sponge Gourd', 'E1112-F1', '50g', '/images/sponge-gourd-e1112.jpg'),
-    v('sponge-gourd-s1109', 'Sponge Gourd', 'S1109-F1', '50g', '/images/sponge-gourd-s1109.jpg'),
-    v('squash-sprinter', 'Squash', 'Sprinter-F1', '100g', '/images/squash-sprinter.jpg'),
-    v('squash-himalya', 'Squash', 'Himalya-F1', '500 seeds', '/images/squash-himalya.jpg'),
-    v('squash-triple-ball', 'Squash', 'Triple Ball-F1', '100g', '/images/squash-triple-ball.jpg'),
-    v('squash-sundar-ball', 'Squash', 'Sundar Ball-F1', '100g', '/images/squash-sundar-ball.jpg'),
-    v('corn-am-786', 'Corn', 'AM 786-F1', '35000 seeds', '/images/corn-am-786.jpg'),
-    v('cauliflower-super-white', 'Cauliflower', 'Super White-F1', '10g', '/images/cauliflower-super-white.jpg'),
-    v('cauliflower-kundan', 'Cauliflower', 'Kundan-F1', '10g', '/images/cauliflower-kundan.jpg'),
-    v('cabbage-1214', 'Cabbage', '1214-F1', '10g', '/images/cabbage-1214.jpg'),
-    v('eggplant-sns-786', 'Eggplant', 'SnS 786-F1', '10g', '/images/eggplant-sns-786.jpg'),
-    v('eggplant-sns-5055', 'Eggplant', 'SnS 5055-F1', '10g', '/images/eggplant-sns-5055.jpg')
+    v('hot-pepper-sadaa-bahaar', 'Hot Pepper', 'Sadaa Bahaar-F1', '10g', '/images/frontback/hot-pepper-sadaa-bahaar.jpg'),
+    v('hot-pepper-hot-100', 'Hot Pepper', 'Hot 100-F1', '10g', '/images/frontback/hot-pepper-hot-100.jpg'),
+    v('hot-pepper-desi-rani', 'Hot Pepper', 'Desi Rani-F1', '10g', '/images/frontback/hot-pepper-desi-rani.jpg'),
+    v('hot-pepper-black-hot', 'Hot Pepper', 'Black Hot-F1', '10g', '/images/frontback/hot-pepper-black-hot.jpg'),
+    v('bottle-gourd-f1002', 'Bottle Gourd', 'F-1002', '50g', '/images/frontback/bottle-gourd-f1002.jpg'),
+    v('bottle-gourd-shaharyar', 'Bottle Gourd', 'Shaharyar-F1', '50g', '/images/frontback/bottle-gourd-shaharyar.jpg'),
+    v('bottle-gourd-s9711', 'Bottle Gourd', 'S9711-F1', '50g', '/images/frontback/bottle-gourd-s9711.jpg'),
+    v('bottle-gourd-ajooba', 'Bottle Gourd', 'Ajooba-F1', '50g', '/images/frontback/bottle-gourd-ajooba.jpg'),
+    v('jalapeno-sns-1189', 'Jalapeño', 'SnS 1189-F1', '1000 seeds', '/images/frontback/jalapeno-sns-1189.jpg'),
+    v('bitter-gourd-sns-2112', 'Bitter Gourd', 'SnS 2112', '50g', '/images/frontback/bitter-gourd-sns-2112.jpg'),
+    v('sweet-pepper-sns-989', 'Sweet Pepper', 'SnS 989-F1', '1000 seeds', '/images/frontback/sweet-pepper-sns-989.jpg'),
+    v('watermelon-big-hero', 'Watermelon', 'Big Hero-F1', '100g', '/images/frontback/watermelon-big-hero.jpg'),
+    v('sweet-pepper-dil-raj', 'Sweet Pepper', 'Dil Raj-F1', '1000 seeds', '/images/frontback/sweet-pepper-dil-raj.jpg'),
+    v('sweet-pepper-komal', 'Sweet Pepper', 'Komal-F1', '10g', '/images/frontback/sweet-pepper-komal.jpg'),
+    v('watermelon-president', 'Watermelon', 'President-F1', '100g', '/images/frontback/watermelon-president.jpg'),
+    v('watermelon-anmol-beauty', 'Watermelon', 'Anmol Beauty-F1', '100g', '/images/frontback/watermelon-anmol-beauty.jpg'),
+    v('watermelon-super-beauty', 'Watermelon', 'Super Beauty-F1', '100g', '/images/frontback/watermelon-super-beauty.jpg'),
+    v('watermelon-tom-cruise', 'Watermelon', 'Tom Cruise-F1', '100g', '/images/frontback/watermelon-tom-cruise.jpg'),
+    v('tomato-sns-8089', 'Tomato', 'SnS 8089', '2500 seeds', '/images/frontback/tomato-sns-8089.jpg'),
+    v('tomato-sns-7089', 'Tomato', 'SnS 7089', '2500 seeds', '/images/frontback/tomato-sns-7089.jpg'),
+    v('tomato-sns-6089', 'Tomato', 'SnS 6089', '2500 seeds', '/images/frontback/tomato-sns-6089.jpg'),
+    v('tomato-fighter', 'Tomato', 'Fighter-F1', '2500 seeds', '/images/frontback/tomato-fighter.jpg'),
+    v('tomato-tufan', 'Tomato', 'Tufan-F1', '2500 seeds', '/images/frontback/tomato-tufan.jpg'),
+    v('onion-early-king', 'Onion', 'Early King (Selection)', '1kg', '/images/frontback/onion-early-king.jpg'),
+    v('onion-super-early', 'Onion', 'Super Early (Selection)', '1kg', '/images/frontback/onion-super-early.jpg'),
+    v('onion-golden-sun', 'Onion', 'Golden Sun (Selection)', '1kg', '/images/frontback/onion-golden-sun.jpg'),
+    v('onion-sns-6689', 'Onion', 'SnS 6689-F1', '1kg', '/images/frontback/onion-sns-6689.jpg'),
+    v('melon-golden-pearl', 'Melon', 'Golden Pearl-F1', '1000 seeds', '/images/frontback/melon-golden-pearl.jpg'),
+    v('melon-white-gold', 'Melon', 'White Gold-F1', '100g', '/images/frontback/melon-white-gold.jpg'),
+    v('melon-golden-chance', 'Melon', 'Golden Chance-F1', '1000 seeds', '/images/frontback/melon-golden-chance.jpg'),
+    v('melon-richer', 'Melon', 'Richer-F1', '1000 seeds', '/images/frontback/melon-richer.jpg'),
+    v('melon-topper', 'Melon', 'Topper-F1', '1000 seeds', '/images/frontback/melon-topper.jpg'),
+    v('cucumber-maqsood', 'Cucumber', 'Maqsood-F1', '1000 seeds', '/images/frontback/cucumber-maqsood.jpg'),
+    v('cucumber-a1', 'Cucumber', 'A1-F1', '1000 seeds', '/images/frontback/cucumber-a1.jpg'),
+    v('cucumber-sns-500', 'Cucumber', 'SnS 500-F1', '1000 seeds', '/images/frontback/cucumber-sns-500.jpg'),
+    v('okra-beauty-queen', 'Okra', 'Beauty Queen-F1', '100g', '/images/frontback/okra-beauty-queen.jpg'),
+    v('okra-khanam', 'Okra', 'Khanam', '1kg', '/images/frontback/okra-khanam.jpg'),
+    v('okra-nasheeli', 'Okra', 'Nasheeli', '1kg', '/images/frontback/okra-nasheeli.jpg'),
+    v('pumpkin-wrestler', 'Pumpkin', 'Wrestler-F1', '50g', '/images/frontback/pumpkin-wrestler.jpg'),
+    v('ridge-gourd-nazoo', 'Ridge Gourd', 'Nazoo-F1', '50g', '/images/frontback/ridge-gourd-nazoo.jpg'),
+    v('sponge-gourd-e1112', 'Sponge Gourd', 'E1112-F1', '50g', '/images/frontback/sponge-gourd-e1112.jpg'),
+    v('sponge-gourd-s1109', 'Sponge Gourd', 'S1109-F1', '50g', '/images/frontback/sponge-gourd-s1109.jpg'),
+    v('squash-sprinter', 'Squash', 'Sprinter-F1', '100g', '/images/frontback/squash-sprinter.jpg'),
+    v('squash-himalya', 'Squash', 'Himalya-F1', '500 seeds', '/images/frontback/squash-himalya.jpg'),
+    v('squash-triple-ball', 'Squash', 'Triple Ball-F1', '100g', '/images/frontback/squash-triple-ball.jpg'),
+    v('squash-sundar-ball', 'Squash', 'Sundar Ball-F1', '100g', '/images/frontback/squash-sundar-ball.jpg'),
+    v('corn-am-786', 'Corn', 'AM 786-F1', '35000 seeds', '/images/frontback/corn-am-786.jpg'),
+    v('cauliflower-super-white', 'Cauliflower', 'Super White-F1', '10g', '/images/frontback/cauliflower-super-white.jpg'),
+    v('cauliflower-kundan', 'Cauliflower', 'Kundan-F1', '10g', '/images/frontback/cauliflower-kundan.jpg'),
+    v('cabbage-1214', 'Cabbage', '1214-F1', '10g', '/images/frontback/cabbage-1214.jpg'),
+    v('eggplant-sns-786', 'Eggplant', 'SnS 786-F1', '10g', '/images/frontback/eggplant-sns-786.jpg'),
+    v('eggplant-sns-5055', 'Eggplant', 'SnS 5055-F1', '10g', '/images/frontback/eggplant-sns-5055.jpg')
   ];
+
+  /* STAGE 2 REDO (2026-12-17, LOCAL ONLY — not pushed): complete front+back
+     packet pictures from Master Catalogue PDF; home shows featured only,
+     Product View shows all 52. FEATURED below is PROVISIONAL (Selected
+     Products PDF 9) until the user/manager confirms the best-seller list.
+     Stage 1 removal remains reversible: set SHOW_PRODUCTS=false to hide all. */
+  var SHOW_PRODUCTS = true;
+  var FEATURED = ['tomato-tufan', 'sweet-pepper-dil-raj', 'onion-sns-6689',
+    'melon-golden-pearl', 'watermelon-president', 'hot-pepper-black-hot',
+    'hot-pepper-sadaa-bahaar', 'hot-pepper-desi-rani', 'hot-pepper-hot-100'];
+  var PRODUCTS_ALL = PRODUCTS;
+  if (!SHOW_PRODUCTS) PRODUCTS = [];
 
   var BEST = { 'Hot Pepper': 'best_hot', 'Bottle Gourd': 'best_bottle', 'Jalapeño': 'best_jal', 'Bitter Gourd': 'best_bitter', 'Sweet Pepper': 'best_sweet', 'Watermelon': 'best_watermelon', 'Tomato': 'best_tomato', 'Onion': 'best_onion', 'Melon': 'best_melon', 'Cucumber': 'best_cucumber', 'Okra': 'best_okra', 'Pumpkin': 'best_pumpkin', 'Ridge Gourd': 'best_ridge', 'Sponge Gourd': 'best_sponge', 'Squash': 'best_squash', 'Corn': 'best_corn', 'Cauliflower': 'best_cauliflower', 'Cabbage': 'best_cabbage', 'Eggplant': 'best_eggplant' };
 
@@ -251,7 +263,13 @@ window.SNS = (function () {
     var list = searchProducts(state.q);
     if (state.cat !== 'All') list = list.filter(function (p) { return p.cat === state.cat; });
     grid.innerHTML = list.length ? list.map(cardHTML).join('')
-      : '<div class="empty-state" style="grid-column:1/-1"><p><strong>' + window.t('no_results') + '</strong></p><p>' + window.t('no_results_hint') + '</p></div>';
+      : (!SHOW_PRODUCTS
+        ? '<div class="empty-state" style="grid-column:1/-1"><p><strong>' +
+          (window.LANG === 'ur' ? 'مصنوعات کی فہرست اپ ڈیٹ ہو رہی ہے۔' : 'Our product list is being updated.') +
+          '</strong></p><p>' +
+          (window.LANG === 'ur' ? 'بیج کے بارے میں معلومات کے لیے واٹس ایپ پر رابطہ کریں۔' : 'Please enquire on WhatsApp for seed availability.') +
+          '</p></div>'
+        : '<div class="empty-state" style="grid-column:1/-1"><p><strong>' + window.t('no_results') + '</strong></p><p>' + window.t('no_results_hint') + '</p></div>');
     var note = document.getElementById('results-note');
     if (note) note.textContent = list.length + ' ' + window.t('shown_note');
     document.querySelectorAll('.cat-dd-opt').forEach(function (c) {
@@ -265,18 +283,39 @@ window.SNS = (function () {
     return key === 'All' ? PRODUCTS.length
       : PRODUCTS.filter(function (p) { return p.cat === key; }).length;
   }
+/* Category icons: black line-art outline style (user reference 2026-12-17,
+     chilli outline drawing). Inline SVG, stroke=currentColor, no fill. */
+  var CAT_ICONS = {
+    'All': '<path d="M24 42V26"/><path d="M24 26C24 18 18 12 9 12c0 9 6 14 15 14Z"/><path d="M24 22c0-8 6-13 15-13 0 9-6 13-15 13Z"/><path d="M14 42h20"/>',
+    'Hot Pepper': '<path d="M29 6c1 4 0 7-2 10"/><path d="M18 14c4-3 10-3 14 1-2 1-3 3-3 6l-4-4-3 5c-1-3-2-5-4-8Z"/><path d="M19 17c-4 8-3 17 4 22 5 4 13 4 17 0-7 1-13-2-16-8-2-4-3-9-5-14Z"/>',
+    'Bottle Gourd': '<path d="M24 5v5"/><path d="M19 10h10c1 5 0 8-2 11 5 2 8 6 8 11a11 11 0 1 1-22 0c0-5 3-9 8-11-2-3-3-6-2-11Z"/><path d="M18 28c-2 3-2 7 1 10"/>',
+    'Jalapeño': '<path d="M27 7c2 3 2 6 0 9"/><path d="M15 16c6-4 13-4 18 0-3 3-6 4-9 4s-6-1-9-4Z"/><path d="M17 19c-2 9 2 18 9 22 6 3 12-1 12-8 0-6-3-11-7-14"/><path d="M22 24c-1 5 1 10 5 13"/>',
+    'Bitter Gourd': '<path d="M25 5c1 3 1 5 0 7"/><path d="M20 12c6-2 12 2 13 9 1 8-3 18-9 21-5 2-10-2-11-9-1-8 2-18 7-21Z"/><path d="M18 18c2 2 2 4 0 6M26 17c2 2 2 4 0 6M19 29c2 2 2 4 0 6M27 28c2 2 2 4 0 6"/>',
+    'Sweet Pepper': '<path d="M24 12V6c0-2 3-3 5-2"/><path d="M15 14c3-3 6-2 9-2s6-1 9 2c3 3 3 8 2 14-1 8-4 14-8 14-2 0-2-1-3-1s-1 1-3 1c-4 0-7-6-8-14-1-6-1-11 2-14Z"/><path d="M18 15c-2 7-1 17 3 24M30 15c2 7 1 17-3 24"/>',
+    'Watermelon': '<path d="M7 15h34c0 14-7 25-17 25S7 29 7 15Z"/><path d="M12 15c1 10 6 18 12 20 6-2 11-10 12-20"/><circle class="dot" cx="19" cy="23" r="1.4"/><circle class="dot" cx="24" cy="28" r="1.4"/><circle class="dot" cx="29" cy="23" r="1.4"/>',
+    'Tomato': '<circle cx="24" cy="29" r="14"/><path d="M24 15c0-4 2-7 6-8"/><path d="M12 17c4 1 7 0 9-3 1 3 4 4 7 3-2 3-5 4-8 3-3 1-6 0-8-3Z"/><path d="M16 24c-2 3-2 7 1 10"/>',
+    'Onion': '<path d="M24 15c0-5 3-9 8-10-1 5-4 9-8 10Zm0 0c-1-4-4-7-8-7 1 4 4 7 8 7Z"/><path d="M24 15c7 3 11 9 11 16a11 11 0 1 1-22 0c0-7 4-13 11-16Z"/><path d="M19 22c-2 4-2 9 1 13M29 22c2 4 2 9-1 13"/>',
+    'Melon': '<ellipse cx="24" cy="27" rx="15" ry="16"/><path d="M24 11c1-3 3-5 6-5"/><path d="M15 15c-3 8-3 16 0 24M24 11v32M33 15c3 8 3 16 0 24"/>',
+    'Cucumber': '<path d="M34 8c2 1 3 3 3 5"/><path d="M13 38c-4-4-3-10 2-16L29 8c4-3 9 0 9 5 0 6-6 14-13 20-5 5-9 8-12 5Z"/><path d="M18 34c5-6 11-13 15-20"/><circle class="dot" cx="17" cy="29" r="1.2"/><circle class="dot" cx="24" cy="24" r="1.2"/><circle class="dot" cx="29" cy="17" r="1.2"/>',
+    'Okra': '<path d="M33 7l4 5-6 3-3-5Z"/><path d="M30 13 14 38c-2 3-6 1-5-2l9-24c1-3 5-4 8-2Z"/><path d="M25 16 15 34M20 15l-7 17"/>',
+    'Pumpkin': '<path d="M24 13c0-4 2-7 6-8 1 4-1 7-4 9"/><ellipse cx="24" cy="29" rx="17" ry="13"/><path d="M15 19c-4 6-4 14 0 20M24 16v26M33 19c4 6 4 14 0 20"/>',
+    'Ridge Gourd': '<path d="M27 5c1 3 1 5 0 7"/><path d="M21 12h9l3 24c0 4-3 7-7 7s-7-3-7-7Z"/><path d="M23 13l-1 27M28 13l1 27"/>',
+    'Sponge Gourd': '<path d="M26 5c1 3 1 5 0 7"/><path d="M19 12c6-2 12 1 13 7l2 15c1 6-4 10-10 9-6 0-10-5-9-11l2-13c0-4 1-6 2-7Z"/><circle class="dot" cx="21" cy="22" r="1.2"/><circle class="dot" cx="27" cy="28" r="1.2"/><circle class="dot" cx="21" cy="34" r="1.2"/>',
+    'Squash': '<path d="M24 14c0-4 2-7 6-8 0 4-2 7-5 8"/><path d="M13 20c4-4 8-5 11-5s7 1 11 5c4 5 4 13 0 18-4 4-8 5-11 5s-7-1-11-5c-4-5-4-13 0-18Z"/><path d="M18 17c-3 7-3 15 0 22M30 17c3 7 3 15 0 22"/>',
+    'Corn': '<path d="M24 5c6 4 9 11 9 19 0 7-4 12-9 12s-9-5-9-12c0-8 3-15 9-19Z"/><path d="M18 11v25M24 7v29M30 11v25M16 17h16M15 25h18M17 33h14"/><path d="M17 32c-5 2-8 6-8 12 5-1 9-4 11-8M31 32c5 2 8 6 8 12-5-1-9-4-11-8"/>',
+    'Cauliflower': '<circle cx="17" cy="20" r="7"/><circle cx="31" cy="20" r="7"/><circle cx="24" cy="14" r="7"/><path d="M14 27c3 3 7 4 10 4s7-1 10-4"/><path d="M11 33c4 6 8 9 13 9s9-3 13-9c-4 2-8 1-13-2-5 3-9 4-13 2Z"/>',
+    'Cabbage': '<circle cx="24" cy="26" r="16"/><path d="M24 10c-7 5-10 11-9 18 1 6 4 11 9 14M24 10c7 5 10 11 9 18-1 6-4 11-9 14"/><path d="M14 20c6 3 14 3 20 0M15 33c5-3 13-3 18 0"/>',
+    'Eggplant': '<path d="M29 6c2 3 2 6 0 9"/><path d="M15 16c6-5 14-5 19 0-4 0-6 2-7 5l-4-4-3 5c-1-3-2-5-5-6Z"/><path d="M18 19c-6 6-7 15-1 21 6 6 17 4 21-4 3-6 1-13-4-18"/>'
+  };
   function catIcon(key) {
-    if (key === 'All') return '/images/sns-logo-mark.png';
-    var slug = key.toLowerCase().replace('ñ', 'n').replace(/[^a-z0-9]+/g, '-');
-    return '/images/icons/' + slug + '.jpg';
+    return '<span class="cat-dd-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">' +
+      (CAT_ICONS[key] || CAT_ICONS.All) + '</svg></span>';
   }
   function catLabel(key) { return key === 'All' ? window.t('filter_all') : catName(key); }
   function updateCatButton() {
     var btn = document.getElementById('cat-dd-btn');
     if (!btn) return;
-    var img = btn.querySelector('.cat-dd-icon');
-    img.src = catIcon(state.cat);
-    img.classList.toggle('cat-dd-icon--all', state.cat === 'All');
+    btn.querySelector('.cat-dd-icon-slot').innerHTML = catIcon(state.cat);
     btn.querySelector('.cat-dd-label').textContent = catLabel(state.cat);
     btn.querySelector('.cat-dd-count').textContent = catCount(state.cat);
   }
@@ -292,14 +331,14 @@ window.SNS = (function () {
     if (!box) return;
     function opt(key) {
       return '<button type="button" class="cat-dd-opt" role="option" aria-selected="false" data-cat="' + key + '">' +
-        '<img class="cat-dd-icon' + (key === 'All' ? ' cat-dd-icon--all' : '') + '" src="' + catIcon(key) + '" alt="" loading="lazy">' +
+        catIcon(key) +
         '<span class="cat-dd-label">' + catLabel(key) + '</span>' +
         '<span class="cat-dd-count">' + catCount(key) + '</span>' +
         '<span class="cat-dd-check" aria-hidden="true">\u2713</span></button>';
     }
     box.innerHTML =
       '<button type="button" class="cat-dd-btn" id="cat-dd-btn" aria-haspopup="listbox" aria-expanded="false">' +
-      '<img class="cat-dd-icon cat-dd-icon--all" src="' + catIcon(state.cat) + '" alt="">' +
+      '<span class="cat-dd-icon-slot"></span>' +
       '<span class="cat-dd-label"></span><span class="cat-dd-count"></span>' +
       '<svg class="cat-dd-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>' +
       '<div class="cat-dd-panel" role="listbox">' + opt('All') +
@@ -321,29 +360,27 @@ window.SNS = (function () {
 
   /* ---------- home renders ---------- */
   function renderHome() {
-    var cats = document.getElementById('cat-cards');
-    if (cats) {
-      cats.innerHTML = CATS.map(function (c, i) {
-        var list = PRODUCTS.filter(function (p) { return p.cat === c.key; });
-        var n = list.length;
-        return '<article class="cat-card card-lift"><div class="ph"><img src="' + c.img + '" alt="' + window.t(c.tkey) + '" loading="lazy"></div>' +
-          '<div class="bd"><span class="ghost-num">0' + (i + 1) + '</span>' +
-          '<h3 class="card-title">' + window.t(c.tkey) + '</h3><p class="desc" style="margin-top:.35rem;flex:1;line-height:1.55;color:var(--muted)">' + window.t(c.desc) + '</p>' +
-          '<div class="chips">' + list.map(function (p) { return '<span class="chip">' + p.variety + '</span>'; }).join('') + '</div>' +
-          '<a class="learn-link" href="/products/?cat=' + encodeURIComponent(c.key) + '">' + window.t('cat_view') + ' <span class="arr">→</span></a>' +
-          '<span style="font-size:.8rem;color:var(--muted)">' + n + ' ' + window.t(n === 1 ? 'cat_variety' : 'cat_varieties') + '</span></div></article>';
-      }).join('');
+    if (!SHOW_PRODUCTS) {
+      ['cat-cards', 'featured-grid', 'gallery-grid'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (!el) return;
+        el.innerHTML = '';
+        var sec = el.closest('section');
+        if (sec) sec.style.display = 'none';
+      });
+      return;
     }
+    /* Home: featured/best-selling only. No category product dump, no all-52 gallery. */
+    ['cat-cards', 'gallery-grid'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      el.innerHTML = '';
+      var sec = el.closest('section');
+      if (sec) sec.style.display = 'none';
+    });
     var feat = document.getElementById('featured-grid');
     if (feat) {
-      var picks = ['hot-pepper-black-hot', 'bottle-gourd-shaharyar', 'jalapeno-sns-1189', 'bitter-gourd-sns-2112'];
-      feat.innerHTML = picks.map(function (id) { return cardHTML(byId(id)); }).join('');
-    }
-    var gal = document.getElementById('gallery-grid');
-    if (gal) {
-      gal.innerHTML = PRODUCTS.map(function (p) {
-        return '<figure><img src="' + p.img + '" alt="' + p.name + '" loading="lazy"><figcaption>' + p.variety + ' · ' + catName(p.cat) + '</figcaption></figure>';
-      }).join('');
+      feat.innerHTML = FEATURED.map(function (id) { return cardHTML(byId(id)); }).join('');
     }
   }
 
@@ -394,7 +431,7 @@ window.SNS = (function () {
     document.querySelectorAll('[data-wa-general]').forEach(function (a) { a.href = waGeneral(); });
   });
 
-  return { PRODUCTS: PRODUCTS, CATS: CATS, byId: byId, searchProducts: searchProducts,
+  return { PRODUCTS: PRODUCTS, PRODUCTS_ALL: PRODUCTS_ALL, SHOW_PRODUCTS: SHOW_PRODUCTS, FEATURED: FEATURED, CATS: CATS, byId: byId, searchProducts: searchProducts,
     addToSatchel: addToSatchel, openSatchel: openSatchel, openModal: openModal,
     waLinkProduct: waLinkProduct, waGeneral: waGeneral, catName: catName };
 })();
