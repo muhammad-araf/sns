@@ -30,7 +30,7 @@
     }
     var mProd = document.getElementById('mobile-products-button');
     var mProdPanel = document.getElementById('mobile-products-panel');
-    if (mProd && mProdPanel) mProd.addEventListener('click', function () { mProdPanel.classList.toggle('open'); mProdPanel.style.display = mProdPanel.classList.contains('open') ? 'flex' : 'none'; });
+    if (mProd && mProdPanel) mProd.addEventListener('click', function () { mProdPanel.classList.toggle('open'); mProdPanel.style.display = mProdPanel.classList.contains('open') ? 'grid' : 'none'; });
 
     /* desktop dropdown: opens instantly on hover, short grace on leave */
     var pBtn = document.getElementById('products-button');
