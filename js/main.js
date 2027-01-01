@@ -1,4 +1,4 @@
-/* SnS Agro v2 — theme, header, scroll effects, forms */
+/* Tricky Agro v2 — theme, header, scroll effects, forms */
 (function () {
   function setTheme(dark) {
     document.documentElement.classList.toggle('dark', dark);
@@ -26,48 +26,6 @@
       menuBtn.addEventListener('click', function () {
         var open = mobileMenu.classList.toggle('open');
         menuBtn.setAttribute('aria-expanded', open);
-      });
-    }
-    var mProd = document.getElementById('mobile-products-button');
-    var mProdPanel = document.getElementById('mobile-products-panel');
-    if (mProd && mProdPanel) mProd.addEventListener('click', function () { mProdPanel.classList.toggle('open'); mProdPanel.style.display = mProdPanel.classList.contains('open') ? 'grid' : 'none'; });
-
-    /* desktop dropdown: opens instantly on hover, short grace on leave */
-    var pBtn = document.getElementById('products-button');
-    var pPanel = document.getElementById('products-panel');
-    if (pBtn && pPanel) {
-      var pWrap = pBtn.closest('.nav-drop') || pBtn.parentElement;
-      var closeTimer = null;
-      function openPanel() {
-        if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
-        pPanel.classList.add('open');
-        pBtn.setAttribute('aria-expanded', 'true');
-      }
-      function closePanel() {
-        if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
-        pPanel.classList.remove('open');
-        pBtn.setAttribute('aria-expanded', 'false');
-      }
-      function scheduleClose() {
-        if (closeTimer) clearTimeout(closeTimer);
-        closeTimer = setTimeout(closePanel, 150);
-      }
-      pBtn.setAttribute('aria-expanded', 'false');
-      pWrap.addEventListener('mouseenter', openPanel);
-      pWrap.addEventListener('mouseleave', scheduleClose);
-      pWrap.addEventListener('focusin', openPanel);
-      pWrap.addEventListener('focusout', function (e) {
-        if (!pWrap.contains(e.relatedTarget)) closePanel();
-      });
-      pBtn.addEventListener('click', function (e) {
-        e.stopPropagation();
-        if (pPanel.classList.contains('open')) closePanel(); else openPanel();
-      });
-      document.addEventListener('click', function (e) {
-        if (!pWrap.contains(e.target)) closePanel();
-      });
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') closePanel();
       });
     }
 
@@ -116,19 +74,14 @@
       var email = document.getElementById('newsletter-email').value;
       var msg = window.LANG === 'ur'
         ? 'السلام علیکم، میں بیج کی خبریں حاصل کرنا چاہتا ہوں۔ میرا ای میل: ' + email
-        : 'Hello SnS Agro, please add me to your seed updates. My email: ' + email;
+        : 'Hello Tricky Agro, please add me to your seed updates. My email: ' + email;
       window.open('https://wa.me/923000616689?text=' + encodeURIComponent(msg), '_blank');
     });
 
     /* contact form → WhatsApp */
     var cf = document.getElementById('enquiry-form');
     if (cf) {
-      var sel = document.getElementById('form-seed');
-      if (sel && window.SNS) {
-        window.SNS.PRODUCTS.forEach(function (p) {
-          var o = document.createElement('option'); o.value = p.name; o.textContent = p.name; sel.appendChild(o);
-        });
-      }
+      var sel = null;
       cf.addEventListener('submit', function (e) {
         e.preventDefault();
         var name = document.getElementById('form-name').value.trim();
